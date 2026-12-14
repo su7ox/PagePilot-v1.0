@@ -1,6 +1,6 @@
 tiktoken
 faiss-cpu
-langchain==0.0.200
+langchain==0.0.20
 PyPDF2
 python-dotenv
 streamlit
