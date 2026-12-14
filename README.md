@@ -8,7 +8,7 @@
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2.svg?logo=google&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2.svg?logo=google&logoColor=white) 
 
 **Chat with your PDF documents using a modern full-stack RAG pipeline.**
 
@@ -53,6 +53,5 @@ The ML architecture uses open-source models for local text embeddings (ensuring 
 * **Intelligent Document Parsing:** Chunks documents by paragraphs and sentences, preserving semantic meaning.
 * **Local Vector Embeddings:** Runs `all-MiniLM-L6-v2` entirely on your machine—no paid embedding API needed.
 * **Hallucination Mitigation:** Gemini is strictly prompted to answer *only* from retrieved context. Returns a fallback if the answer isn't in the PDF.
-
 ---
 
